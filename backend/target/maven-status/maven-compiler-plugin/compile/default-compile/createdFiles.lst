@@ -1,0 +1,4 @@
+com\example\taskprioritizer\controller\TaskController.class
+com\example\taskprioritizer\model\Task.class
+com\example\taskprioritizer\service\TaskService.class
+com\example\taskprioritizer\TaskPrioritizerApplication.class
